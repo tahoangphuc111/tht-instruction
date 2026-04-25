@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CP Wiki | Documentation</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.0/marked.min.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="favicon.ico" alt="Logo" class="logo-img">
+                <span>CP Wiki Docs</span>
+            </div>
+            <div class="nav-links">
+                <a href="#installation-guide" data-i18n="nav_install">Cài đặt</a>
+                <a href="#update-guide" data-i18n="nav_update">Cập nhật</a>
+                <div class="lang-switcher">
+                    <button id="btn-vi" class="lang-btn active" title="Tiếng Việt">
+                        <img src="vi.svg" alt="VI">
+                    </button>
+                    <button id="btn-en" class="lang-btn" title="English">
+                        <img src="en.svg" alt="EN">
+                    </button>
+                </div>
+                <a href="https://github.com/tahoangphuc111/tht" target="_blank" class="btn-github">GitHub</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-label" data-i18n="sidebar_label">Mục lục</div>
+            <ul id="table-of-contents">
+            </ul>
+        </aside>
+        
+        <div class="main-wrapper">
+            <main class="content">
+                <header class="hero">
+                    <h1 data-i18n="hero_title">Thiết lập hệ thống chuyên nghiệp</h1>
+                    <p data-i18n="hero_subtitle">Khởi tạo trải nghiệm CP Wiki hoàn hảo với các bước hướng dẫn chuẩn xác.</p>
+                </header>
+
+                <div id="markdown-body" class="markdown-body">
+                    <div class="loading-container">
+                        <span data-i18n="loading">Đang tải nội dung...</span>
+                    </div>
+                </div>
+            </main>
+
+            <footer class="footer">
+                <div class="footer-container">
+                    <p>&copy; 2026 CP Wiki Team. <span data-i18n="footer_text">Tài liệu kỹ thuật chính thức.</span></p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
